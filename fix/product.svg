@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="THE 5 mA FIX product card: an LM317 regulator, the $1 part">
+<title>THE 5 mA FIX</title>
+<defs>
+<pattern id="hz" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="28" height="56" fill="#111"/><rect x="28" width="28" height="56" fill="#e8d21e"/></pattern>
+<pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="2"/></pattern>
+<radialGradient id="glow" cx="50%" cy="48%" r="45%"><stop offset="0" stop-color="#39ff14" stop-opacity=".22"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient>
+<linearGradient id="tab" x1="0" x2="1"><stop offset="0" stop-color="#8a929c"/><stop offset=".5" stop-color="#e3e7ec"/><stop offset="1" stop-color="#7d858f"/></linearGradient>
+<linearGradient id="leg" x1="0" x2="1"><stop offset="0" stop-color="#9aa1a9"/><stop offset=".5" stop-color="#eef1f4"/><stop offset="1" stop-color="#8d949c"/></linearGradient>
+</defs>
+<rect width="1200" height="1200" fill="#0b0d10"/>
+<rect width="1200" height="1200" fill="url(#grid)"/>
+<rect width="1200" height="40" fill="url(#hz)"/>
+<rect y="1160" width="1200" height="40" fill="url(#hz)"/>
+<text x="600" y="96" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="32" letter-spacing="7" fill="#39ff14">BILL VARNI · CONSTANT-CURRENT BUILD SHEET</text>
+<text x="600" y="305" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="165" fill="#eceff3">THE 5 mA FIX</text>
+<circle cx="600" cy="640" r="380" fill="url(#glow)"/>
+<!-- LM317 TO-220 -->
+<g transform="translate(600 0)">
+<rect x="-150" y="350" width="300" height="190" rx="10" fill="url(#tab)" stroke="#5b626b" stroke-width="4"/>
+<circle cx="0" cy="430" r="42" fill="#0b0d10" stroke="#5b626b" stroke-width="5"/>
+<rect x="-150" y="520" width="300" height="290" rx="8" fill="#16181c" stroke="#3a3f47" stroke-width="4"/>
+<rect x="-150" y="520" width="300" height="20" fill="#000" opacity=".35"/>
+<text x="0" y="640" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="66" fill="#eceff3">LM317</text>
+<text x="0" y="700" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="500" font-size="30" fill="#9aa3ae">ADJ · OUT · IN</text>
+<circle cx="-92" cy="770" r="12" fill="#0b0d10" opacity=".7"/>
+<rect x="-112" y="810" width="34" height="200" rx="6" fill="url(#leg)"/>
+<rect x="-17" y="810" width="34" height="200" rx="6" fill="url(#leg)"/>
+<rect x="78" y="810" width="34" height="200" rx="6" fill="url(#leg)"/>
+<text x="-95" y="1050" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="30" fill="#9aa3ae">ADJ</text>
+<text x="0" y="1050" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="30" fill="#9aa3ae">OUT</text>
+<text x="95" y="1050" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="30" fill="#9aa3ae">IN</text>
+</g>
+<!-- $1 badge -->
+<g transform="translate(940 520) rotate(10)">
+<circle r="128" fill="#39ff14"/>
+<circle r="112" fill="none" stroke="#071003" stroke-width="4" stroke-dasharray="10 9"/>
+<text y="22" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="110" fill="#071003">$1</text>
+<text y="72" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="34" letter-spacing="5" fill="#071003">PART</text>
+</g>
+<!-- ohms tag -->
+<g transform="translate(260 560) rotate(-8)">
+<rect x="-130" y="-62" width="260" height="124" rx="14" fill="#14181e" stroke="#e53935" stroke-width="5"/>
+<text y="-4" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="62" fill="#eceff3">250 Ω</text>
+<text y="40" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="26" letter-spacing="3" fill="#e53935">1.25 V ÷ R = 5 mA</text>
+</g>
+<text x="600" y="1098" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="34" fill="#eceff3">Designed by the machine he says is useless.</text>
+<text x="600" y="1140" text-anchor="middle" font-family="Archivo Narrow, Arial Narrow, sans-serif" font-weight="700" font-size="24" letter-spacing="4" fill="#9aa3ae">ELECTRONICS BUILD SHEET ONLY · NO HEALTH CLAIMS</text>
+</svg>
