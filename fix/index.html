@@ -1,0 +1,150 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noimageindex">
+<title>THE 5 mA FIX: constant-current build sheet (Bill Varni)</title><link rel="icon" href="/bill/icons/fix.svg">
+<meta property="og:title" content="THE 5 mA FIX"><meta property="og:description" content="The $1 part that tamed Bill&#x27;s power supply. Designed by the machine he says is useless."><meta property="og:image" content="https://overkillkulture.github.io/bill/fix/product.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--card:#14181e;--card2:#181d24;--line:#262c35;--text:#eceff3;--dim:#9aa3ae;--red:#e53935;--green:#39ff14;--gold:#e8b04a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:'Space Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif}
+body{background:radial-gradient(800px 420px at 50% -8%,rgba(57,255,20,.10),transparent 60%),linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px) 0 0/100% 44px,var(--bg)}
+a{color:inherit}
+.bar{position:sticky;top:0;z-index:9;background:var(--gold);color:#111;font:700 12px/1.3 'Archivo Narrow',system-ui;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:7px 10px}
+.wrap{max-width:640px;margin:0 auto;padding:18px 18px 40px}
+.disp{font-family:Anton,Impact,'Arial Narrow Bold',sans-serif;font-weight:400;letter-spacing:.01em;line-height:.95;margin:0}
+.lbl{font-family:'Archivo Narrow',system-ui;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;text-decoration:none;color:var(--dim);margin-bottom:14px}.ic{width:18px;height:18px;flex:none}
+.hero{border-radius:14px;overflow:hidden;border:3px solid var(--green);box-shadow:0 0 22px rgba(57,255,20,.25)}.hero img{display:block;width:100%;height:auto}
+h1{font-size:clamp(52px,15vw,88px);margin:6px 0 8px}
+.tag{font-size:19px;line-height:1.4;margin:0 0 16px}
+.pricebox{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 10px}
+.price{font-family:Anton,Impact,sans-serif;font-size:48px;color:var(--green);line-height:1}
+.repl{font:700 11px/1 'Archivo Narrow',system-ui;letter-spacing:.1em;background:#262c35;color:var(--gold);border-radius:4px;padding:5px 7px;text-transform:uppercase}
+.buy{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;background:var(--green);color:#071003;font:800 22px/1.1 'Space Grotesk',system-ui;text-decoration:none;padding:20px 18px;border-radius:10px;box-shadow:0 0 26px rgba(57,255,20,.35);margin:12px 0 8px}
+.buy .ic{width:28px;height:28px}
+.buy:hover{filter:brightness(1.08)}
+.del{color:var(--dim);font-size:13.5px;text-align:center;margin:0 0 6px}
+.disc{border:1px dashed #4a525e;border-radius:8px;padding:10px 12px;color:var(--dim);font-size:13px;margin:14px 0 0}
+.sec{display:flex;align-items:baseline;gap:10px;margin:36px 0 12px}
+.sec .n{font-family:Anton,Impact,sans-serif;color:var(--red);font-size:22px}.sec .t{font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.schem{display:block;width:100%;height:auto;border-radius:12px}
+.parts{list-style:none;margin:0;padding:0}.parts li{display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}.parts li:last-child{border:0}
+.parts b{min-width:40px;flex:none;color:var(--green);font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px}
+ol.steps{margin:0;padding:0 0 0 22px;font-size:16px;line-height:1.5}ol.steps li{margin:0 0 10px}ol.steps li::marker{color:var(--red);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--dim);font:700 12px 'Archivo Narrow',system-ui;letter-spacing:.12em;text-transform:uppercase}td.g{color:var(--green);font-weight:700}
+.ts p{margin:0 0 12px;font-size:15.5px;line-height:1.45}.ts b{color:var(--gold)}
+.roast{border-left:3px solid var(--red);padding:4px 0 4px 12px;color:var(--dim);font-size:14.5px;margin:22px 0 0}
+.foot{text-align:center;margin-top:34px;color:var(--dim)}.foot .lbl{font-size:12px;color:var(--text)}.foot small{display:block;font-size:10px;letter-spacing:.25em;margin-top:4px}
+</style></head><body><div class="bar">Built for Bill in under 24 hours. Every name and price is a placeholder.</div><div class="wrap">
+<a class="back" href="/bill/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg> Bill&#x27;s Base Command</a>
+<div class="hero"><img src="/bill/fix/product.png" alt="THE 5 mA FIX product card: an LM317 regulator chip, the $1 part" width="1200" height="1200"></div>
+<p class="lbl" style="color:var(--green);font-size:12px;margin:20px 0 0">Digital build sheet · electronics</p>
+<h1 class="disp">THE 5 mA FIX</h1>
+<p class="tag">The $1 part that tamed Bill&#x27;s power supply. Designed by the machine he says is useless.</p>
+<p style="color:var(--dim);font-size:15px;margin:0 0 10px">Current control for electrolysis and colloidal rigs. You have a 12 V / 500 mA wall supply and you want a steady 5 mA, not whatever the water feels like today. This sheet shows the one chip and one resistor that hold it there. We sell the current fix, not the liquid.</p>
+<div class="pricebox"><span class="price">$15</span><span class="repl">Price placeholder · Bill sets the real one</span></div>
+<a class="buy" href="https://buy.stripe.com/aFabJ2dSA0fofKm6kO8Vi1K" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg> Buy the build sheet · $15</a>
+<p class="del">Delivered to your email the same day, by hand. Paid through Overkor Teknologies until Bill claims this page.</p>
+<p class="disc"><b>Electronics build sheet only. No health claims. Use at your own risk.</b></p>
+
+<div class="sec"><span class="n">01</span><span class="t lbl">What&#x27;s in the sheet</span></div>
+<div class="card"><ul class="parts"><li><b>1</b>Full wiring diagram, labeled pin by pin</li><li><b>2</b>Parts list: what to ask for at the counter</li><li><b>3</b>Step-by-step build, about ten minutes on the bench</li><li><b>4</b>The meter check: prove it&#x27;s 5 mA before you trust it</li><li><b>5</b>Troubleshooting: what it means when the number drifts</li></ul></div>
+
+<div class="sec"><span class="n">02</span><span class="t lbl">The wiring (preview)</span></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" class="schem" role="img" aria-label="Wiring diagram: supply plus to LM317 IN; 250 ohm resistor from OUT to ADJ; ADJ through the milliamp meter to the anode; cathode back to supply minus">
+<title>THE 5 mA FIX wiring diagram</title>
+<style>
+.w{fill:none;stroke:#eceff3;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.t{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;fill:#eceff3}
+.d{font-family:'Archivo Narrow','Arial Narrow',Arial,sans-serif;font-weight:700;fill:#9aa3ae;letter-spacing:.06em}
+.g{fill:#39ff14}.r{fill:#e53935}
+</style>
+<rect width="720" height="460" rx="14" fill="#0f1216"/>
+<!-- supply -->
+<rect x="30" y="140" width="110" height="180" rx="10" fill="#14181e" stroke="#4a525e" stroke-width="3"/>
+<text x="85" y="222" text-anchor="middle" class="t" font-size="22">12 V DC</text>
+<text x="85" y="246" text-anchor="middle" class="d" font-size="14">SUPPLY</text>
+<text x="85" y="264" text-anchor="middle" class="d" font-size="14">500 mA</text>
+<text x="122" y="176" text-anchor="middle" class="t r" font-size="22">+</text>
+<text x="122" y="306" text-anchor="middle" class="t" font-size="24" fill="#9aa3ae">&#8722;</text>
+<!-- + to IN -->
+<path class="w" d="M140 170H230" stroke="#e53935" style="stroke:#e53935"/>
+<!-- LM317 -->
+<rect x="230" y="130" width="130" height="80" rx="6" fill="#1d2025" stroke="#39ff14" stroke-width="3"/>
+<text x="295" y="166" text-anchor="middle" class="t" font-size="22">LM317</text>
+<text x="240" y="196" class="d" font-size="13">IN</text>
+<text x="350" y="196" text-anchor="end" class="d" font-size="13">OUT</text>
+<text x="295" y="204" text-anchor="middle" class="d" font-size="13">ADJ</text>
+<circle cx="230" cy="170" r="5" class="g"/><circle cx="360" cy="170" r="5" class="g"/><circle cx="295" cy="210" r="5" class="g"/>
+<!-- OUT to resistor -->
+<path class="w" d="M360 170H450V185"/>
+<path class="w" d="M450 185l-12 6 24 10-24 10 24 10-24 10 12 6V270"/>
+<text x="430" y="222" text-anchor="end" class="t" font-size="22">250 &#937;</text>
+<text x="430" y="242" text-anchor="end" class="d" font-size="13">&#188; W (240&#8211;270)</text>
+<!-- ADJ to node -->
+<path class="w" d="M295 210V270H450"/>
+<circle cx="450" cy="270" r="7" class="g"/>
+<!-- node to meter -->
+<path class="w" d="M450 270H556"/>
+<circle cx="580" cy="270" r="24" fill="#14181e" stroke="#e8b04a" stroke-width="4"/>
+<text x="580" y="278" text-anchor="middle" class="t" font-size="20" fill="#e8b04a" style="fill:#e8b04a">mA</text>
+<text x="580" y="234" text-anchor="middle" class="d" font-size="13">METER IN SERIES</text>
+<!-- meter to anode -->
+<path class="w" d="M604 270H630V312"/>
+<!-- jar -->
+<path d="M480 322V420a10 10 0 0 0 10 10H660a10 10 0 0 0 10-10V322" fill="none" stroke="#4a525e" stroke-width="4"/>
+<rect x="484" y="350" width="182" height="76" rx="6" fill="#2dd4e8" fill-opacity=".14"/>
+<path d="M484 350H666" stroke="#2dd4e8" stroke-opacity=".5" stroke-width="2"/>
+<rect x="623" y="312" width="14" height="96" rx="3" fill="#d08a4a"/>
+<rect x="513" y="312" width="14" height="96" rx="3" fill="#d08a4a"/>
+<text x="630" y="384" text-anchor="middle" class="t" font-size="20" fill="#0b0d10" style="fill:#0b0d10">+</text>
+<text x="520" y="384" text-anchor="middle" class="t" font-size="20" fill="#0b0d10" style="fill:#0b0d10">&#8722;</text>
+<text x="630" y="446" text-anchor="middle" class="d" font-size="12">ANODE (+)</text>
+<text x="520" y="446" text-anchor="middle" class="d" font-size="12">CATHODE (&#8722;)</text>
+<text x="575" y="400" text-anchor="middle" class="d" font-size="11">KEEP APART</text>
+<!-- cathode back to supply - -->
+<path class="w" d="M520 312V300H140"/>
+<!-- formula -->
+<text x="30" y="60" class="t" font-size="20">Current is set by the resistor:</text>
+<text x="30" y="92" class="t g" font-size="26" style="fill:#39ff14">I = 1.25 V &#247; R  &#8594;  1.25 &#247; 250 = 5 mA</text>
+</svg>
+
+<p style="color:var(--dim);font-size:14px;margin:10px 0 0">LM317 legs, looking at the printed face with legs down: ADJ · OUT · IN.</p>
+
+<div class="sec"><span class="n">03</span><span class="t lbl">Parts list</span></div>
+<div class="card"><ul class="parts">
+<li><b>1×</b><span>LM317 adjustable regulator, TO-220 package (the $1 part)</span></li>
+<li><b>1×</b><span>250 &#937; resistor, &#188; W. No 250 on the shelf? Grab a 240 &#937; (about 5.2 mA) and a 270 &#937; (about 4.6 mA)</span></li>
+<li><b>4×</b><span>Alligator clip leads</span></li>
+<li><b>1×</b><span>Multimeter with a mA range (any cheap one works)</span></li>
+<li><b>1×</b><span>Your existing 12 V / 500 mA DC supply</span></li></ul></div>
+
+<div class="sec"><span class="n">04</span><span class="t lbl">The short version</span></div>
+<div class="card"><ol class="steps">
+<li>Supply <b>+</b> goes to the LM317 <b>IN</b> leg.</li>
+<li>Put the 250 &#937; resistor between <b>OUT</b> and <b>ADJ</b>.</li>
+<li>The <b>ADJ</b> leg feeds the anode (the <b>+</b> electrode), through the meter.</li>
+<li>The cathode (the <b>&#8722;</b> electrode) goes back to supply <b>&#8722;</b>.</li>
+<li>Meter on mA, in series, before you trust anything.</li></ol>
+<p style="color:var(--dim);font-size:14px;margin:6px 0 0">Why it works: the LM317 holds 1.25 V across that resistor no matter what, so the current is 1.25 &#247; R. With 250 &#937; that&#x27;s 5 mA.</p></div>
+
+<div class="sec"><span class="n">05</span><span class="t lbl">Resistor vs. current</span></div>
+<div class="card"><table><tr><th>Resistor</th><th>Current</th><th>Notes</th></tr>
+<tr><td>240 &#937;</td><td>~5.2 mA</td><td>Common value</td></tr>
+<tr><td>250 &#937;</td><td class="g">5.0 mA</td><td>Dead on</td></tr>
+<tr><td>270 &#937;</td><td>~4.6 mA</td><td>Common value</td></tr>
+<tr><td>2.4 k&#937; alone</td><td>&#8804; 5 mA</td><td>Cheap cap, but it drifts</td></tr></table>
+<p style="color:var(--dim);font-size:14px;margin:10px 0 0">A plain 2.4 k&#937; resistor in series caps you near 5 mA (12 &#247; 2400), but the current wanders as the water changes. The LM317 holds it steady.</p></div>
+
+<div class="sec"><span class="n">06</span><span class="t lbl">Troubleshooting (a taste)</span></div>
+<div class="card ts">
+<p><b>Starts near zero, then climbs.</b> Normal with distilled water: it barely conducts at first. Watch the meter rise and settle at your set current.</p>
+<p><b>Reads 0 mA.</b> Check the meter lead is in the mA jack and the meter is in series, not across the wires.</p>
+<p><b>Electrodes crusting up.</b> Wipe the buildup off between runs, and keep the electrodes apart so they never touch.</p></div>
+
+<p class="roast">Bill says computers are useless. A computer drew this. Bill&#x27;s rig now has a current he can set and read. Draw your own conclusions, buddy.</p>
+<a class="buy" href="https://buy.stripe.com/aFabJ2dSA0fofKm6kO8Vi1K" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg> Get THE 5 mA FIX · $15</a>
+<p class="disc"><b>Electronics build sheet only. No health claims. Use at your own risk.</b></p>
+<div class="foot"><div class="lbl">Built by computers. Sorry, Bill.</div><small class="lbl">Price is a placeholder · replaceable</small></div>
+</div></body></html>
