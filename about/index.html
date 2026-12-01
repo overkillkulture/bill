@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noimageindex">
+<title>Who is Bill Varni (preview)</title><link rel="icon" href="/bill/icons/about.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151411;--card:#1e1c18;--line:#34312b;--text:#fff;--dim:#b3aea4;--red:#D62828}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 'Space Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text)}
+a{color:#fff}
+.bar{position:sticky;top:0;z-index:9;background:var(--red);color:#fff;font:700 12px/1.3 'Space Grotesk',system-ui;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:7px 12px}
+nav.top{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:12px 10px 0}
+nav.top a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:var(--card);border:1px solid var(--line);padding:5px 11px 5px 5px;border-radius:999px}
+nav.top a img{width:24px;height:24px;border-radius:6px}
+nav.top a.on{border-color:var(--red);background:#2a1715}
+.wrap{max-width:980px;margin:0 auto;padding:18px 18px 70px}
+h1,h2,h3,.disp{font-family:Anton,Impact,'Arial Narrow Bold',sans-serif;font-weight:400;letter-spacing:.01em;margin:0;line-height:.98}
+h2{font-size:clamp(32px,6.5vw,46px);margin:0 0 14px}h3{font-size:22px;margin:0 0 4px}
+.kicker{font:700 12px/1.3 'Space Grotesk',system-ui;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+section{margin:46px 0}
+.top{display:grid;gap:22px;align-items:center;margin-top:16px}
+@media(min-width:820px){.top{grid-template-columns:400px 1fr}}
+.photo{position:relative;border-radius:20px;overflow:hidden;border:1px solid #3a372f;aspect-ratio:1/1;background:#0f0e0c}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo:before,.photo:after{content:"";position:absolute;width:30px;height:30px;border:4px solid var(--red);z-index:2}
+.photo:before{top:14px;left:14px;border-right:0;border-bottom:0}.photo:after{bottom:14px;right:14px;border-left:0;border-top:0}
+.photo .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:12.5px;color:#ddd;z-index:1}
+h1{font-size:clamp(66px,19vw,118px)}
+.roles{font:700 12px/1.6 'Space Grotesk',system-ui;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:10px 0 14px}.roles i{font-style:normal;color:var(--red);margin:0 6px}
+.lede{font-size:19px;margin:0;color:#ece9e3}
+.big{border-left:5px solid var(--red);padding:6px 0 6px 18px;margin:34px 0 0}
+.big p{font-family:Anton,Impact,sans-serif;font-size:clamp(28px,5.6vw,44px);line-height:1.1;margin:0}
+.big cite{display:block;font-style:normal;color:var(--dim);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}
+.builds{display:grid;gap:12px}@media(min-width:760px){.builds{grid-template-columns:1fr 1fr}}
+.b{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.b img{width:58px;height:58px;border-radius:14px;flex:none}
+.b p{margin:4px 0 0;font-size:15.5px;color:#d9d5cd}
+.b .say{display:block;margin-top:8px;font-size:14px;color:var(--dim);font-style:italic}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:620px){.skills{grid-template-columns:repeat(3,1fr)}}@media(min-width:900px){.skills{grid-template-columns:repeat(4,1fr)}}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
+.sk img{width:62px;height:62px;border-radius:14px;display:block;margin:0 auto 8px}
+.sk b{display:block;font-size:15px;line-height:1.2}.sk span{display:block;font-size:12.5px;color:var(--dim);margin-top:3px;line-height:1.3}
+.quotes{display:grid;gap:12px}@media(min-width:760px){.quotes{grid-template-columns:1fr 1fr}}
+.q{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:0 14px 14px 0;padding:14px 16px;font-size:17px;font-weight:500}
+.q cite{display:block;font-style:normal;font-weight:700;color:var(--dim);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:8px}
+.vals{display:grid;gap:10px;counter-reset:v}
+.v{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.v:before{counter-increment:v;content:counter(v,decimal-leading-zero);font-family:Anton,Impact,sans-serif;font-size:28px;color:var(--red);line-height:1}
+.v p{margin:2px 0 0;font-size:15.5px;color:#d9d5cd}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:10px 18px 10px 10px;border-radius:10px;text-decoration:none;font-size:17px}
+.btn img{width:30px;height:30px;border-radius:8px}
+.btn.alt{background:#fff;color:#151411}
+.btn.ghost{background:transparent;border:2px solid #fff;color:#fff}
+.roast{margin-top:40px;border:1px dashed #5a554c;border-radius:14px;padding:14px 16px;color:var(--dim);font-size:14.5px}
+.roast b{color:#fff}
+footer{margin-top:30px;border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--dim)}
+</style></head><body>
+<div class="bar">Who is Bill · built from his own public words</div>
+<nav class="top"><a href="/bill/"><img src="/bill/icons/araya.svg" alt="" width="24" height="24">Base Command</a><a href="/bill/about/" class="on"><img src="/bill/icons/about.svg" alt="" width="24" height="24">Who is Bill</a><a href="/bill/join/"><img src="/bill/icons/join.svg" alt="" width="24" height="24">Join</a><a href="/bill/oasis/"><img src="/bill/logos/second-wind.svg" alt="" width="24" height="24">The Oasis</a></nav>
+<div class="wrap">
+
+<div class="top">
+<div class="photo"><img src="/bill/img/bill.jpg" alt="Bill Varni standing on a driftwood stump, hands on hips, blue sky" width="748" height="748"><div class="cap">The founder, inspecting the site. The site is a stump.</div></div>
+<div><p class="kicker">Who is Bill</p><h1>BILL VARNI</h1>
+<div class="roles">BUILDER<i>&#9670;</i>GROWER<i>&#9670;</i>HOMESTEADER<i>&#9670;</i>TRUCK BUILDER<i>&#9670;</i>FOUNDER</div>
+<p class="lede">A Santa Cruz builder who can put up a house, raise ducks, get a bus running and make a truck run on french-fry oil. Now he wants 300 acres on a mountain so the last master craftsmen can teach the next ones. He'd also like you to know computers are useless. This page was built on one anyway.</p></div>
+</div>
+
+<div class="big"><p>"I could build a house or a waterfall or a car or a mountain&hellip; or a heaven."</p><cite>Bill, on Instagram</cite></div>
+
+<section><p class="kicker">What he builds</p><h2>Real things, with his hands</h2>
+<div class="builds">
+<div class="b"><img src="/bill/icons/truck.svg" alt="" width="58" height="58"><div><h3>A truck that runs on french-fry oil</h3><p>A mechanical diesel that burns what other people throw out: fry oil, old motor oil, differential lube.</p><span class="say">"That's why I'm building a machine. That'll run on anything."</span></div></div>
+<div class="b"><img src="/bill/icons/filter.svg" alt="" width="58" height="58"><div><h3>The filter rig</h3><p>A pump and two canister water-separator filters: run the oil through twice, then straight back in the tank.</p><span class="say">"Filter it, don't throw it out."</span></div></div>
+<div class="b"><img src="/bill/icons/home.svg" alt="" width="58" height="58"><div><h3>Heaven, by the beach</h3><p>A homestead in Santa Cruz, built by hand: construction, growing, animals. He calls it what it is.</p><span class="say">"I'm in California, Santa Cruz, over by the beach, building my heaven."</span></div></div>
+<div class="b"><img src="/bill/icons/duck.svg" alt="" width="58" height="58"><div><h3>Ducks, and their eggs</h3><p>He's raised ducks and sold the eggs. Real food from his own place.</p></div></div>
+<div class="b"><img src="/bill/icons/golf.svg" alt="" width="58" height="58"><div><h3>Quick golf and an RV park</h3><p>Two businesses on his list: a short, fast golf course and an RV park.</p><span class="say">"Quick golf is one of my big big things. I'm trying to build an RV park."</span></div></div>
+<div class="b"><img src="/bill/icons/food.svg" alt="" width="58" height="58"><div><h3>Food for man</h3><p>A restaurant menu built to feed people properly.</p><span class="say">"A restaurant menu that fills people instead of destroy them."</span></div></div>
+<div class="b"><img src="/bill/icons/bus.svg" alt="" width="58" height="58"><div><h3>Buses and motorhomes</h3><p>Knows the rigs, the trailers and what license you need to pull them.</p><span class="say">"I'm all about getting a bus running."</span></div></div>
+<div class="b"><img src="/bill/icons/land.svg" alt="" width="58" height="58"><div><h3>300 acres on the hill</h3><p>The big one: a trade school and ranch where masters teach and apprentices build the place. Working name: Second Wind.</p><span class="say">"Soon as I get the 300 acres on the hill then I'll start putting things in motion."</span></div></div>
+</div></section>
+
+<section><p class="kicker">The skills</p><h2>What Bill can do</h2>
+<div class="skills">
+<div class="sk"><img src="/bill/icons/about.svg" alt="" width="62" height="62"><b>Construction</b><span>"All kinds of construction"</span></div>
+<div class="sk"><img src="/bill/icons/truck.svg" alt="" width="62" height="62"><b>Diesel builds</b><span>Mechanical diesels on waste oil</span></div>
+<div class="sk"><img src="/bill/icons/filter.svg" alt="" width="62" height="62"><b>Fuel systems</b><span>Filters, separators, pumps</span></div>
+<div class="sk"><img src="/bill/icons/grow.svg" alt="" width="62" height="62"><b>Growing</b><span>Hands in the dirt</span></div>
+<div class="sk"><img src="/bill/icons/duck.svg" alt="" width="62" height="62"><b>Animals</b><span>Ducks, eggs, the whole yard</span></div>
+<div class="sk"><img src="/bill/icons/home.svg" alt="" width="62" height="62"><b>Homesteading</b><span>Heaven, by hand</span></div>
+<div class="sk"><img src="/bill/icons/bus.svg" alt="" width="62" height="62"><b>Rigs &amp; buses</b><span>Get it running</span></div>
+<div class="sk"><img src="/bill/icons/golf.svg" alt="" width="62" height="62"><b>Quick golf</b><span>Short course designer</span></div>
+<div class="sk"><img src="/bill/icons/food.svg" alt="" width="62" height="62"><b>Real food</b><span>A menu that fills you up</span></div>
+<div class="sk"><img src="/bill/icons/trade.svg" alt="" width="62" height="62"><b>Trade &amp; barter</b><span>Value over money</span></div>
+<div class="sk"><img src="/bill/icons/teach.svg" alt="" width="62" height="62"><b>Finding masters</b><span>Knows the old guys who can fix anything</span></div>
+<div class="sk"><img src="/bill/icons/land.svg" alt="" width="62" height="62"><b>Founder</b><span>A trade school on a mountain</span></div>
+</div></section>
+
+<section><p class="kicker">In his own words</p><h2>Bill, unfiltered (mostly)</h2>
+<div class="quotes">
+<div class="q">"My hands are in the dirt. I know how to do all kinds of construction."<cite>Bill, on Instagram</cite></div>
+<div class="q">"Nobody can fix anything. Nobody could cook anything. Nobody can grow anything."<cite>Bill, on Instagram</cite></div>
+<div class="q">"Think about abundance. You don't have to need money; you could trade&hellip; and get more value."<cite>Bill, on Instagram</cite></div>
+<div class="q">"Talk to your neighbor. Talk to your friends. Start learning about people again."<cite>Bill, on Instagram</cite></div>
+<div class="q">"Prisons are full of people that take bad deals&hellip; That's why my rehab is gonna exist."<cite>Bill, on Instagram</cite></div>
+<div class="q">"I'm the king builder."<cite>Bill, on Instagram</cite></div>
+</div></section>
+
+<section><p class="kicker">What he stands for</p><h2>The Bill code</h2>
+<div class="vals">
+<div class="v"><div><h3>Skill beats screens</h3><p>If you can fix it, cook it or grow it, you're free. He's been saying it in the comments for a year.</p></div></div>
+<div class="v"><div><h3>Waste is fuel</h3><p>Fry oil, old motor oil, a stump on the beach. Nothing is trash until Bill says so.</p></div></div>
+<div class="v"><div><h3>Neighbors, not apps</h3><p>Yardwork used to be a Saturday get-together. He wants that back.</p></div></div>
+<div class="v"><div><h3>On-the-job experience is the new education</h3><p>Learn from a master, on real work, and get paid while you do it.</p></div></div>
+<div class="v"><div><h3>Everybody deserves another deal</h3><p>That's the whole point of the 300 acres.</p></div></div>
+</div>
+<div class="cta"><a class="btn" href="/bill/join/"><img src="/bill/icons/join.svg" alt="" width="30" height="30">Join Second Wind</a><a class="btn alt" href="/bill/oasis/"><img src="/bill/logos/second-wind.svg" alt="" width="30" height="30">See The Oasis plan</a><a class="btn ghost" href="/bill/"><img src="/bill/icons/araya.svg" alt="" width="30" height="30">Base Command</a></div>
+</section>
+
+<div class="roast"><b>Bill did not approve this page.</b> He also did not approve the internet. If something's wrong, he'll say so loudly, and every complaint becomes a bug report. Claim this page, Bill.</div>
+<footer>Built for Bill Varni from his own public Instagram comments and his own plans. Quotes are his, trimmed for length. Brand and business names are placeholders until Bill renames them.</footer>
+</div></body></html>

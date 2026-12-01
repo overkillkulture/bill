@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noimageindex">
+<title>Join Second Wind: four doors in (preview)</title><link rel="icon" href="/bill/icons/join.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151411;--card:#1e1c18;--card2:#24221d;--line:#34312b;--text:#ffffff;--dim:#b3aea4;--red:#D62828}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 'Space Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text)}
+a{color:#fff}
+.bar{position:sticky;top:0;z-index:9;background:var(--red);color:#fff;font:700 12px/1.3 'Space Grotesk',system-ui;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:7px 12px}
+nav.top{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:12px 10px 0}
+nav.top a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:var(--card);border:1px solid var(--line);padding:5px 11px 5px 5px;border-radius:999px}
+nav.top a img{width:24px;height:24px;border-radius:6px}
+nav.top a.on{border-color:var(--red);background:#2a1715}
+.wrap{max-width:980px;margin:0 auto;padding:18px 18px 70px}
+h1,h2,h3{font-family:Anton,Impact,'Arial Narrow Bold',sans-serif;font-weight:400;letter-spacing:.01em;margin:0;line-height:1}
+h1{font-size:clamp(52px,13vw,96px)}h2{font-size:clamp(30px,6vw,42px);margin:0 0 10px}h3{font-size:24px;margin:0 0 4px}
+.kicker{font:700 12px/1.3 'Space Grotesk',system-ui;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+.hero{border-radius:22px;padding:28px 22px;margin-top:14px;display:grid;gap:18px;align-items:center;background:radial-gradient(600px 300px at 90% 0,rgba(214,40,40,.22),transparent 60%),var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:26px;height:26px;border:4px solid var(--red)}
+.hero:before{top:12px;left:12px;border-right:0;border-bottom:0}.hero:after{bottom:12px;right:12px;border-left:0;border-top:0}
+@media(min-width:820px){.hero{grid-template-columns:1fr 190px;padding:44px}}
+.hero p{font-size:18.5px;margin:12px 0 0;max-width:600px;color:#e9e6e0}
+.hero img{width:150px;height:150px;margin:0 auto;border-radius:22px}
+.doors{display:grid;gap:12px;margin-top:30px}
+@media(min-width:760px){.doors{grid-template-columns:1fr 1fr}}
+.door{display:flex;gap:14px;align-items:flex-start;text-align:left;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;width:100%}
+.door:hover,.door:focus-visible{border-color:#6b2420}
+.door.on{border-color:var(--red);background:#22140f;box-shadow:0 0 0 3px rgba(214,40,40,.25)}
+.door img{width:60px;height:60px;border-radius:14px;flex:none}
+.door p{margin:6px 0 8px;font-size:15px;color:var(--dim)}
+.door .go{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13.5px;color:var(--red);letter-spacing:.06em;text-transform:uppercase}
+.form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-top:30px}
+.form .grid{display:grid;gap:12px}
+@media(min-width:760px){.form .two{grid-template-columns:1fr 1fr}}
+label.f{display:grid;gap:5px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+input[type=text],input[type=email],select,textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;font-weight:400;padding:12px 13px;border-radius:10px;border:1px solid #45413a;background:#110f0d;color:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);outline-offset:1px}
+textarea{min-height:130px;resize:vertical}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#e9e6e0}
+.consent input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:#D62828}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:10px 18px 10px 10px;border-radius:10px;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn img{width:30px;height:30px;border-radius:8px}
+.btn.dark{background:#fff;color:#151411}
+.plain{background:#201d18;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 14px;font-size:15px;margin:0;color:#e9e6e0}
+.err{color:#ff7b6e;font-weight:700;font-size:14.5px;min-height:1em;margin:0}
+.after{display:none;background:#1b2417;border:1px solid #3c5a33;border-radius:10px;padding:12px 14px;font-size:15px}
+.after.show{display:block}.after a{color:#fff}
+.after code{word-break:break-all;font-size:12.5px;display:block;background:#110f0d;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:6px;max-height:110px;overflow:auto;white-space:pre-wrap}
+.what{display:grid;gap:10px;margin-top:30px}
+@media(min-width:760px){.what{grid-template-columns:repeat(3,1fr)}}
+.what div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;color:#e9e6e0}
+.what b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;color:var(--red);line-height:1;margin-bottom:4px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--dim)}
+</style></head><body>
+<div class="bar">Join Bill · working names are placeholders until Bill approves</div>
+<nav class="top"><a href="/bill/"><img src="/bill/icons/araya.svg" alt="" width="22" height="22">Base Command</a><a href="/bill/oasis/"><img src="/bill/logos/second-wind.svg" alt="" width="22" height="22">The Oasis</a><a href="/bill/join/" class="on"><img src="/bill/icons/join.svg" alt="" width="22" height="22">Join</a><a href="/bill/about/"><img src="/bill/icons/about.svg" alt="" width="22" height="22">Who is Bill</a></nav>
+<div class="wrap">
+<div class="hero"><div><p class="kicker">Join Second Wind · The Other Deal</p><h1>Four doors in.</h1>
+<p>Learn a trade from a master. Teach the trade you spent a lifetime on. Put land or money behind it. Or just show up and work. Pick a door, tell us who you are, and you're on the list.</p></div>
+<img src="/bill/icons/join.svg" alt="An open gate at sunrise" width="160" height="160"></div>
+
+<div class="doors" role="list">
+<button class="door" type="button" data-door="Apprentice" role="listitem"><img src="/bill/icons/apprentice.svg" alt="" width="64" height="64"><span><h3>Apprentice</h3><p>You want a trade you can prove with your own hands: electrical, plumbing, body work, engines, fiberglass, carpentry, the kitchen. You learn on the job, building the place itself.</p><span class="go">Choose this door &rsaquo;</span></span></button>
+<button class="door" type="button" data-door="Master craftsman" role="listitem"><img src="/bill/icons/teach.svg" alt="" width="64" height="64"><span><h3>Master craftsman</h3><p>You've spent a lifetime on a craft and want it to outlive you. The plan: three days a week, apprentices who show up, and a shop to teach in.</p><span class="go">Choose this door &rsaquo;</span></span></button>
+<button class="door" type="button" data-door="Land or funding partner" role="listitem"><img src="/bill/icons/land.svg" alt="" width="64" height="64"><span><h3>Land or funding partner</h3><p>You hold land, run a foundation or land trust, or back projects like this. Ask for the plan; partnerships are discussed directly.</p><span class="go">Choose this door &rsaquo;</span></span></button>
+<button class="door" type="button" data-door="Volunteer" role="listitem"><img src="/bill/icons/volunteer.svg" alt="" width="64" height="64"><span><h3>Volunteer</h3><p>Pull invasives, swing a hammer, bring tools or a truck. Every phase needs hands before it needs money.</p><span class="go">Choose this door &rsaquo;</span></span></button>
+</div>
+
+<form class="form" id="apply" novalidate>
+<h2>Your application</h2>
+<p class="plain"><b>This opens your email app with everything filled in; press send.</b> Nothing is stored on this page. It goes to araya@overkillkulture.com, the inbox that handles Second Wind sign-ups, and someone writes back.</p>
+<div class="grid" style="margin-top:14px">
+<div class="grid two"><label class="f">Your name<input type="text" id="nm" autocomplete="name" maxlength="80" required></label>
+<label class="f">Your email<input type="email" id="em" autocomplete="email" maxlength="120" required></label></div>
+<label class="f">Which door<select id="dr" required><option value="">Pick one</option><option>Apprentice</option><option>Master craftsman</option><option>Land or funding partner</option><option>Volunteer</option></select></label>
+<label class="f">One paragraph about you<textarea id="ab" maxlength="1500" placeholder="What you can do, what you want to learn or give, and where you are." required></textarea></label>
+<label class="consent"><input type="checkbox" id="ok" required><span>I agree that Second Wind may email me about this project. Used for nothing else, never sold, deleted on request.</span></label>
+<p class="err" id="err" role="alert"></p>
+<div><button class="btn" type="submit"><img src="/bill/icons/mail.svg" alt="" width="30" height="30">Open my email to send</button></div>
+<div class="after" id="after"><b>Your email app should be open now. Press send.</b> Nothing opened? Copy this into a new email to <a href="mailto:araya@overkillkulture.com">araya@overkillkulture.com</a>:<code id="raw"></code></div>
+</div></form>
+
+<div class="what"><div><b>1</b>You press send. Your application lands in one inbox.</div><div><b>2</b>Someone reads it and writes back, usually within a few days.</div><div><b>3</b>You hear when your door opens: the land, the shop or the first work day.</div></div>
+<p class="plain" style="margin-top:22px">Second Wind is a 501(c)(3) in formation: gifts are not tax-deductible yet, and nothing here takes money. The rehab track is in planning; nothing here is a medical or treatment service. This is not an offer to sell securities. Partnerships are discussed directly.</p>
+<p style="margin-top:18px"><a class="btn dark" href="/bill/oasis/"><img src="/bill/logos/second-wind.svg" alt="" width="30" height="30">Read the whole plan</a></p>
+<footer>Second Wind Trade School &amp; Ranch is a working name (REPLACEABLE). Built for Bill Varni from his own public words; Bill renames anything on claim.</footer>
+</div>
+<script>(function(){
+var TO="araya@overkillkulture.com",f=document.getElementById('apply'),nm=document.getElementById('nm'),em=document.getElementById('em'),dr=document.getElementById('dr'),ab=document.getElementById('ab'),ok=document.getElementById('ok'),err=document.getElementById('err'),after=document.getElementById('after'),raw=document.getElementById('raw');
+var doors=[].slice.call(document.querySelectorAll('.door'));
+function pick(d,scroll){dr.value=d;doors.forEach(function(b){b.classList.toggle('on',b.dataset.door===d)});if(scroll){f.scrollIntoView({behavior:'smooth'});setTimeout(function(){nm.focus({preventScroll:true})},350)}}
+doors.forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.door,true)})});
+dr.addEventListener('change',function(){pick(dr.value,false)});
+var map={apprentice:'Apprentice',master:'Master craftsman',partner:'Land or funding partner',land:'Land or funding partner',funder:'Land or funding partner',volunteer:'Volunteer'};
+var q=(location.search.match(/[?&]door=([^&]+)/)||[])[1];if(q&&map[q.toLowerCase()])pick(map[q.toLowerCase()],false);
+function build(){var n=nm.value.trim(),e=em.value.trim(),d=dr.value,a=ab.value.trim();
+var subj='Second Wind: '+d+' application from '+n;
+var body=['Door: '+d,'Name: '+n,'Email: '+e,'','About me:',a,'','Consent: yes, Second Wind may email me about this project.','','(Sent from the Second Wind join page)'].join('\r\n');
+return 'mailto:'+TO+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+window.secondWindMailto=build;
+f.addEventListener('submit',function(ev){ev.preventDefault();var m=[];
+if(!nm.value.trim())m.push('your name');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim()))m.push('a working email');if(!dr.value)m.push('a door');if(!ab.value.trim())m.push('one paragraph about you');if(!ok.checked)m.push('the consent box');
+if(m.length){err.textContent='Still need: '+m.join(', ')+'.';after.classList.remove('show');return}
+err.textContent='';var href=build();f.dataset.href=href;raw.textContent=decodeURIComponent(href.replace(/^mailto:[^?]+\?/,'').replace(/&body=/,'\n\n').replace(/^subject=/,'Subject: '));after.classList.add('show');location.href=href;});
+})();</script></body></html>
