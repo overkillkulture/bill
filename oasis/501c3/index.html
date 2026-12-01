@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noimageindex">
+<title>How Bill gets his 501(c)(3) (preview)</title><link rel="icon" href="/bill/logos/new-tartaria-works.svg"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#1b1a17;color:#f3ead7}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:repeating-linear-gradient(45deg,#fff 0 1px,transparent 1px 7px)}
+a{color:#e8b04a}
+.bar{position:sticky;top:0;z-index:9;background:#e8b04a;color:#1b1a17;font:700 13px/1.3 system-ui;letter-spacing:.05em;text-transform:uppercase;text-align:center;padding:8px 12px}
+nav.top{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:12px 10px 0}
+nav.top a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;color:#f3ead7;background:#2a2823;border:1px solid #3d3a33;padding:7px 11px;border-radius:999px}
+nav.top a.on{background:#f3ead7;color:#1b1a17}
+.wrap{max-width:1040px;margin:0 auto;padding:18px 18px 70px}
+h1,h2,h3,.disp{font-family:Impact,'Arial Narrow Bold','Arial Black',sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(46px,9vw,92px)}h2{font-size:clamp(30px,5vw,44px);margin:0 0 8px}h3{font-size:26px;margin:0 0 6px}
+.kicker{font:800 13px/1.3 system-ui;letter-spacing:.16em;text-transform:uppercase;color:#e8b04a;margin:0 0 6px}
+.sub{font-size:20px;max-width:640px;opacity:.92}
+.ic{width:20px;height:20px;flex:none}
+.btn{display:inline-flex;align-items:center;gap:9px;background:#e8b04a;color:#1b1a17;font-weight:800;padding:13px 18px;border-radius:12px;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn.alt{background:transparent;color:#f3ead7;border:2px solid #f3ead7}
+.btn.green{background:#7cc36a}
+.card{background:#25231f;border:1px solid #3a372f;border-radius:20px;padding:22px}
+.grid{display:grid;gap:18px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+section{margin:46px 0}
+.note{background:#e8b04a22;border:1px dashed #e8b04a;border-radius:14px;padding:14px 16px;font-size:15.5px}
+.small{font-size:14px;opacity:.7}
+.price{font-family:Impact,sans-serif;font-size:34px;color:#e8b04a}
+.repl{font:700 11px/1 system-ui;letter-spacing:.08em;background:#3d3a33;color:#e8b04a;border-radius:6px;padding:4px 6px;vertical-align:middle}
+footer{margin-top:60px;border-top:1px solid #3a372f;padding-top:18px;font-size:14px;opacity:.75}
+img{max-width:100%;height:auto;display:block}
+
+body{background:#f4efe4;color:#1f2a22}body:before{display:none}
+a{color:#a8521f}
+nav.top a{background:#fff;color:#1f3a2b;border-color:#d9cfbb}nav.top a.on{background:#1f3a2b;color:#f4efe4}
+.bar{background:#1f3a2b;color:#f4efe4}
+footer{border-color:#d9cfbb}
+.o h1,.o h2,.o h3{font-family:Georgia,'Times New Roman',serif;font-weight:700;letter-spacing:0}
+.o h1{font-size:clamp(44px,8vw,78px);line-height:1}.o h2{font-size:clamp(28px,4.4vw,40px);color:#1f3a2b;margin:0 0 12px}
+.o h3{font-size:22px;color:#1f3a2b;margin:0 0 6px}
+.o .kicker{color:#a8521f}
+.ohero{background:#1f3a2b;color:#f4efe4;border-radius:28px;padding:34px 26px;display:grid;gap:26px;align-items:center;margin-top:14px;position:relative;overflow:hidden}
+@media(min-width:860px){.ohero{grid-template-columns:1fr 280px;padding:48px}}
+.ohero h1{color:#f4efe4}.ohero .lede{font-size:21px;max-width:620px;margin:12px 0 0;opacity:.95}
+.ohero img{width:100%;max-width:280px;margin:0 auto}
+.ohero .kicker{color:#f0a46b}
+.quote{margin:26px 0 0;border-left:4px solid #e2792f;padding:2px 0 2px 18px;font-family:Georgia,serif;font-size:20px;font-style:italic}
+.quote cite{display:block;font-style:normal;font-family:system-ui;font-size:14px;opacity:.75;margin-top:6px}
+.obtn{display:inline-flex;align-items:center;gap:9px;background:#e2792f;color:#1b1a17;font-weight:800;padding:13px 18px;border-radius:12px;text-decoration:none;border:0;font-size:16.5px;cursor:pointer}
+.obtn.ghost{background:transparent;color:#f4efe4;border:2px solid #f4efe4}
+.obtn.dark{background:#1f3a2b;color:#f4efe4;align-self:flex-start}
+.status{display:inline-block;margin-top:18px;background:#f4efe41a;border:1px solid #f4efe455;border-radius:999px;padding:7px 14px;font-size:14px}
+.osec{margin:56px 0}
+.ocard{background:#fff;border:1px solid #e3d9c6;border-radius:20px;padding:24px;box-shadow:0 2px 0 #e3d9c6}
+.ocard>.ic{width:34px;height:34px;color:#a8521f;margin-bottom:8px}
+.flow{display:grid;gap:12px;align-items:center}
+@media(min-width:820px){.flow{grid-template-columns:1fr auto 1fr auto 1fr}}
+.flow .arrow{text-align:center;font-size:28px;color:#a8521f}
+.landsvg{width:100%;height:auto;border-radius:20px;display:block}
+.master{display:flex;flex-direction:column;gap:6px}
+.age{font-family:Georgia,serif;font-size:44px;color:#a8521f;line-height:1}
+.phases{display:grid;gap:14px}
+@media(min-width:820px){.phases{grid-template-columns:repeat(3,1fr)}}
+.phase{background:#fff;border:1px solid #e3d9c6;border-top:6px solid #2e4a2b;border-radius:16px;padding:20px}
+.phase .n{font-family:Georgia,serif;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#a8521f;font-weight:700}
+.phase.p3{border-top-color:#e2792f}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;background:#f4efe4;border:1px solid #d9cfbb;border-radius:999px;padding:3px 10px;margin-top:8px}
+.help{display:grid;gap:16px}@media(min-width:860px){.help{grid-template-columns:1.3fr 1fr 1fr}}
+.help .ocard{display:flex;flex-direction:column;gap:10px}
+.oform{display:grid;gap:10px}
+.oform input[type=text],.oform input[type=email]{font:inherit;padding:12px 13px;border-radius:10px;border:1px solid #cfc4ae;background:#fbf8f2;color:#1f2a22}
+.oform .c{display:flex;gap:9px;font-size:14px;align-items:flex-start}
+.oform .roles{display:flex;flex-wrap:wrap;gap:8px;font-size:14.5px}
+.oform .roles label{background:#f4efe4;border:1px solid #d9cfbb;border-radius:999px;padding:5px 11px}
+.hp{position:absolute;left:-5000px}
+.legal{background:#fff7ea;border:1px solid #f0c99f;border-radius:14px;padding:14px 16px;font-size:15px}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.step{background:#fff;border:1px solid #e3d9c6;border-left:6px solid #2e4a2b;border-radius:16px;padding:18px 18px 16px}
+.step h2{font-size:24px;margin:0 0 8px}
+.step label.tick{display:flex;gap:10px;align-items:flex-start;font-weight:700;margin-bottom:8px}
+.step label.tick input{width:24px;height:24px;flex:none}
+.step ul{margin:8px 0;padding-left:20px}
+.step .go{display:inline-block;margin-top:6px;font-weight:700}
+.warn{background:#fff7ea;border:2px solid #e2792f;border-radius:14px;padding:14px 16px;font-size:16px}
+.chk{font-size:13px;font-weight:700;color:#a8521f}
+</style></head><body>
+<div class="bar">Preview for Bill. Not public. Not linked from anywhere.</div>
+<div class="wrap"><div class="o">
+<p><a href="/bill/oasis/">&larr; Back to The Oasis</a></p>
+<p class="kicker">Your checklist</p>
+<h1 style="font-size:clamp(34px,7vw,56px)">How Bill gets his 501(c)(3)</h1>
+<p class="legal" id="disclaimer"><b>General information, not legal advice.</b> Facts below come from irs.gov, sos.ca.gov and oag.ca.gov pages read on 2026-11-30. Anything marked (check) could not be confirmed from a published page: confirm it at the linked source before you rely on it.</p>
+<p style="margin:18px 0 0"><a class="btn" id="start-501c3" href="https://bizfileonline.sos.ca.gov/">Start my 501(c)(3)</a></p>
+<p class="small" style="margin:6px 0 0">Opens the California Secretary of State filing site (step 1). It cannot file for you: you fill it in and you press submit.</p>
+<ol class="steps" style="margin-top:18px">
+<li class="step" id="step1"><h2>Step 1: Form a California nonprofit public benefit corporation</h2><label class="tick"><input type="checkbox" aria-label="Step 1 done"> Done</label><p>File the Articles of Incorporation for a nonprofit public benefit corporation with the California Secretary of State, online at bizfileonline. Write bylaws and seat a board. The IRS looks for an independent board; <b>three unrelated directors</b> is the safe plan.</p><ul><li>Filing fee: $30 per the <a href="https://www.sos.ca.gov/business-programs/business-entities/forms/corporations-california-domestic">Secretary of State forms page (sos.ca.gov)</a>, which lists the form as ARTS-PB <span class="chk">(check: bizfileonline may call it ARTS-PB-501(c)(3); the forms page <a href="https://www.sos.ca.gov/business-programs/business-entities/forms/corporations-california-domestic">sos.ca.gov</a> lists only ARTS-PB)</span>.</li></ul><a class="go" href="https://bizfileonline.sos.ca.gov/">Start at bizfileonline.sos.ca.gov</a></li><li class="step" id="step2"><h2>Step 2: Get an EIN</h2><label class="tick"><input type="checkbox" aria-label="Step 2 done"> Done</label><p>The IRS gives the Employer Identification Number free, online, once the corporation exists.</p><a class="go" href="https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online">Apply for an EIN (irs.gov)</a></li><li class="step" id="step3"><h2>Step 3: Apply to the IRS for 501(c)(3) status</h2><label class="tick"><input type="checkbox" aria-label="Step 3 done"> Done</label><p>Two forms, both filed online on pay.gov. The simple one, <b>Form 1023-EZ</b>, only works if <b>all</b> of these are true: you do not project more than $50,000 a year in gross receipts in any of the next 3 years, have not exceeded $50,000 in any of the past 3 years, and own assets worth no more than $250,000 (<a href="https://www.irs.gov/instructions/i1023ez">Form 1023-EZ instructions and eligibility worksheet, irs.gov</a>).</p><p><b>Bill&#39;s likely path:</b> the 300 acres will very likely put the assets over the $250,000 line once the land is owned, so plan on the full <b>Form 1023</b> (<a href="https://www.irs.gov/instructions/i1023">Form 1023 instructions, irs.gov</a>).</p><ul><li>Fee: $275 for Form 1023-EZ, $600 for Form 1023, per the <a href="https://www.irs.gov/charities-non-profits/form-1023-and-1023-ez-amount-of-user-fee">IRS user fee page (irs.gov)</a>, read 2026-11-30 (the page was last updated 09-Oct-2026). You pay on pay.gov when you file; pay.gov shows the amount in force that day.</li><li>File within 27 months after the end of the month the corporation was formed, and an approval reaches back to the formation date (<a href="https://www.irs.gov/instructions/i1023">Form 1023 instructions, irs.gov</a>). Later than that, exemption starts the day you file.</li></ul><a class="go" href="https://www.pay.gov/public/login">Open pay.gov and search "1023" or "1023-EZ"</a></li><li class="step" id="step4"><h2>Step 4: Claim California state tax exemption</h2><label class="tick"><input type="checkbox" aria-label="Step 4 done"> Done</label><p>After the IRS determination letter arrives, send it to the Franchise Tax Board with Form FTB 3500A so California also treats the corporation as exempt. Mail the completed form and a copy of the federal determination letter to: Exempt Organizations Unit, MS F120, Franchise Tax Board, PO Box 1286, Rancho Cordova CA 95741-1286. The 2025 form lists no fee (<a href="https://www.ftb.ca.gov/forms/misc/3500a.pdf">FTB 3500A, ftb.ca.gov</a>, read 2026-11-30).</p><a class="go" href="https://www.ftb.ca.gov/forms/misc/3500a.pdf">Form FTB 3500A (ftb.ca.gov)</a></li><li class="step" id="step5"><h2>Step 5: Register with the California Attorney General</h2><label class="tick"><input type="checkbox" aria-label="Step 5 done"> Done</label><p>The Registry of Charitable Trusts wants Form CT-1 within 30 days of first receiving charitable assets (cash gifts, property, grants). The initial registration fee is $50, paid at filing, online. Source: <a href="https://oag.ca.gov/charities/initial-reg">Initial Registration (oag.ca.gov)</a>.</p><a class="go" href="https://oag.ca.gov/charities/initial-reg">Start CT-1 (oag.ca.gov)</a></li><li class="step" id="step6"><h2>Step 6: Wait, and say the right words meanwhile</h2><label class="tick"><input type="checkbox" aria-label="Step 6 done"> Done</label><p>Typical IRS wait, per the IRS &ldquo;Where&#39;s my application&rdquo; page (last updated 29-Oct-2026): for Form 1023, 80% of determinations within 191 days (applications submitted on or before October 1, 2026); for Form 1023-EZ, 80% within 22 days, or within 120 days if it needs further review (on or before October 7, 2026). These move: <a href="https://www.irs.gov/charities-non-profits/charitable-organizations/wheres-my-application-for-tax-exempt-status">read the current numbers (irs.gov)</a>.</p><p><b>You can say:</b> "501(c)(3) in formation."</p><p class="warn"><b>Do not say "tax-deductible" until the IRS determination letter arrives.</b> Because an approval can reach back to the formation date when filed in time (step 3), gifts made in the meantime may turn out to count, but that is for the letter to decide, not the sign.</p><p><b>Faster bridge: a fiscal sponsor.</b> An existing 501(c)(3) agrees to receive gifts for your project and passes them on under an agreement. Donors give to the sponsor, so gifts can be deductible from day one, for a fee the sponsor sets. Background: <a href="https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations">IRS 501(c)(3) requirements</a>.</p></li>
+</ol>
+<p class="small" style="margin-top:22px">Ticking a box is just for you; nothing is sent anywhere.</p>
+</div></div>
+<footer>Built for Bill Varni. Tell us which step got you stuck and we rewrite it.</footer>
+</body></html>
