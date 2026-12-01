@@ -30,7 +30,8 @@ h1{font-size:clamp(52px,15vw,88px);margin:6px 0 8px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
 .schem{display:block;width:100%;height:auto;border-radius:12px}
 .parts{list-style:none;margin:0;padding:0}.parts li{display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}.parts li:last-child{border:0}
-.parts b{min-width:40px;flex:none;color:var(--green);font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px}
+.parts b{min-width:34px;flex:none;color:var(--green);font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:18px}
+.zoom{display:inline-flex;align-items:center;gap:6px;color:var(--green);font-size:14px;font-weight:700;margin:10px 0 0}
 ol.steps{margin:0;padding:0 0 0 22px;font-size:16px;line-height:1.5}ol.steps li{margin:0 0 10px}ol.steps li::marker{color:var(--red);font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--dim);font:700 12px 'Archivo Narrow',system-ui;letter-spacing:.12em;text-transform:uppercase}td.g{color:var(--green);font-weight:700}
 .ts p{margin:0 0 12px;font-size:15.5px;line-height:1.45}.ts b{color:var(--gold)}
@@ -110,7 +111,8 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 6px;b
 <text x="30" y="92" class="t g" font-size="26" style="fill:#39ff14">I = 1.25 V &#247; R  &#8594;  1.25 &#247; 250 = 5 mA</text>
 </svg>
 
-<p style="color:var(--dim);font-size:14px;margin:10px 0 0">LM317 legs, looking at the printed face with legs down: ADJ · OUT · IN.</p>
+<a class="zoom" href="/bill/fix/schematic.svg">Tap to open the diagram full size &rsaquo;</a>
+<p style="color:var(--dim);font-size:14px;margin:8px 0 0">LM317 legs, looking at the printed face with legs down: ADJ · OUT · IN.</p>
 
 <div class="sec"><span class="n">03</span><span class="t lbl">Parts list</span></div>
 <div class="card"><ul class="parts">
